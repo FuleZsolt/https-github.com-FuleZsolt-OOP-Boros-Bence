@@ -1,0 +1,64 @@
+@hostname = http://localhost:5100/api
+@id = 31
+
+# Diákok lekérdezése
+GET {{hostname}}/Diakok
+Accept: application/json-.
+
+###
+
+# Egy diák lekérdezése
+GET {{hostname}}/Diakok/{{id}}
+Accept: application/json
+
+###
+
+# Diákok létszáma
+GET {{hostname}}/Diakok/Count
+
+###
+
+# Érdemjegy átlag
+GET {{hostname}}/Diakok/Avg
+
+###
+
+# Érdemjegyek csoportosítva
+GET {{hostname}}/Diakok/Jegyek
+
+###
+
+# Elégtelen email címek
+GET {{hostname}}/Diakok/Elegtelen
+
+###
+
+# Diák létrehozása
+POST {{hostname}}/Diakok
+Content-Type: application/json
+
+{
+  "nev": "Teszt Elek",
+  "email": "elek@teszt.hu",
+  "erdemjegy": 3
+}
+
+###
+
+# Diák adatainak módosítása
+PUT {{hostname}}/Diakok/{{id}}
+Content-Type: application/json
+
+{
+  "id": {{id}},
+  "nev": "Teszt Elek",
+  "email": "elek@teszt.hu",
+  "erdemjegy": 5
+}
+
+###
+
+# Diák törlése
+DELETE {{hostname}}/Diakok/{{id}}
+
+###
