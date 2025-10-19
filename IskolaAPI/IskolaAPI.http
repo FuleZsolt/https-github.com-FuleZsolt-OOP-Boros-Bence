@@ -62,3 +62,8 @@ Content-Type: application/json
 DELETE {{hostname}}/Diakok/{{id}}
 
 ###
+
+# Diák törlése
+DELETE {{hostname}}/Diakok/{{id}}
+
+###
