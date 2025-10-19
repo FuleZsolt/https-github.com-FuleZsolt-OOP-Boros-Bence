@@ -63,7 +63,3 @@ DELETE {{hostname}}/Diakok/{{id}}
 
 ###
 
-# Diák törlése
-DELETE {{hostname}}/Diakok/{{id}}
-
-###
