@@ -87,6 +87,8 @@ namespace IskolaAPI.Controllers
         {
             return _context.diakok.Where(d => d.erdemjegy == 1)
                 .Select(d => d.email).ToList();
+
+
         }
 
         // PUT: api/Diakok/5
